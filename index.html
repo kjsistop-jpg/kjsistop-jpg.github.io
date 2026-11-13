@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="미래안전기술원 모바일 앱 개발자 공식 포털 - AI 오목, AI 장기, 스마트 TBM, 토목기사 필답형 등">
+  <title>미래안전기술원 모바일 앱 포털</title>
+  <style>
+    :root { color-scheme: light; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #f5f7fb;
+      color: #1f2937;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Malgun Gothic", sans-serif;
+      line-height: 1.7;
+    }
+    .wrap {
+      max-width: 860px;
+      margin: 40px auto 60px;
+      padding: 40px;
+      background: #ffffff;
+      border: 1px solid #e5e7eb;
+      border-radius: 16px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+    }
+    header {
+      border-bottom: 1px solid #e5e7eb;
+      padding-bottom: 24px;
+      margin-bottom: 32px;
+    }
+    h1 {
+      font-size: 28px;
+      color: #111827;
+      margin: 0 0 10px;
+      letter-spacing: -0.5px;
+    }
+    .meta {
+      color: #64748b;
+      font-size: 14px;
+      margin: 0;
+    }
+    .intro {
+      font-size: 15px;
+      color: #374151;
+      margin: 16px 0 0;
+    }
+    h2 {
+      font-size: 20px;
+      color: #1e3a8a;
+      margin: 36px 0 16px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .app-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 16px;
+      margin-top: 16px;
+    }
+    .app-card {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 20px;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .app-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.06);
+    }
+    .app-card h3 {
+      margin: 0 0 8px;
+      font-size: 17px;
+      color: #0f172a;
+    }
+    .app-card p {
+      margin: 0 0 14px;
+      font-size: 13.5px;
+      color: #64748b;
+      min-height: 40px;
+    }
+    .card-links {
+      display: flex;
+      gap: 12px;
+      font-size: 13px;
+    }
+    .card-links a {
+      color: #2563eb;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .card-links a:hover {
+      text-decoration: underline;
+    }
+    .policy-box {
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      border-radius: 12px;
+      padding: 20px;
+      margin-top: 28px;
+    }
+    .policy-box h3 {
+      margin: 0 0 8px;
+      font-size: 16px;
+      color: #1e40af;
+    }
+    .policy-box p {
+      margin: 0;
+      font-size: 14px;
+      color: #1e3a8a;
+    }
+    footer {
+      margin-top: 40px;
+      padding-top: 24px;
+      border-top: 1px solid #e5e7eb;
+      color: #64748b;
+      font-size: 13px;
+      line-height: 1.8;
+    }
+    footer a {
+      color: #4b5563;
+      text-decoration: underline;
+    }
+    @media (max-width: 650px) {
+      .wrap {
+        margin: 0;
+        border: 0;
+        border-radius: 0;
+        padding: 24px 20px;
+      }
+      h1 {
+        font-size: 23px;
+      }
+      .app-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <h1>미래안전기술원 모바일 앱 공식 포털</h1>
+      <p class="meta">개발자 / 운영자: 미래안전기술원 (김진선) · 문의: <a href="mailto:kjsistop@gmail.com" style="color: #2563eb;">kjsistop@gmail.com</a></p>
+      <p class="intro">미래안전기술원은 실생활과 전문 실무, 건전한 여가를 돕는 모바일 애플리케이션을 개발·배포하고 있습니다. 본 포털을 통해 서비스 중인 앱 목록과 법적 고지(개인정보처리방침 및 이용약관)를 투명하게 공개합니다.</p>
+    </header>
+
+    <section>
+      <h2>📱 서비스 애플리케이션</h2>
+      <div class="app-grid">
+        <div class="app-card">
+          <h3>⚪⚫ AI 오목 (Omok)</h3>
+          <p>정통 15줄 오목 대국, 8단계 인공지능, 실력 지수 및 정밀한 착수 분석 리포트 제공</p>
+          <div class="card-links">
+            <a href="omok/">개인정보처리방침</a>
+            <a href="https://kjsistop-jpg.github.io/play-legal/ai-omok.html" target="_blank" rel="noopener">이용약관</a>
+          </div>
+        </div>
+
+        <div class="app-card">
+          <h3>♟️ AI 장기 (Janggi)</h3>
+          <p>수준별 AI 대국, 기보 복기 및 착수 정밀 분석, Elo 레이팅 기반 실력 성장 관리</p>
+          <div class="card-links">
+            <a href="janggi/">개인정보처리방침</a>
+            <a href="https://kjsistop-jpg.github.io/play-legal/ai-janggi.html" target="_blank" rel="noopener">이용약관</a>
+          </div>
+        </div>
+
+        <div class="app-card">
+          <h3>📐 토목기사 필답형</h3>
+          <p>토목기사 실기 수험 대비 기출문제 풀이, 오답 복습 및 핵심 정리 수험서</p>
+          <div class="card-links">
+            <a href="civil/">개인정보처리방침</a>
+            <a href="https://kjsistop-jpg.github.io/play-legal/civil-engineer-written.html" target="_blank" rel="noopener">이용약관</a>
+          </div>
+        </div>
+
+        <div class="app-card">
+          <h3>🦺 스마트 TBM</h3>
+          <p>건설·제조 현장 일일 안전회의(TBM) 및 위험성평가 기반 맞춤 점검 일지 관리</p>
+          <div class="card-links">
+            <a href="safety">개인정보처리방침</a>
+            <a href="https://kjsistop-jpg.github.io/play-legal/smart-tbm.html" target="_blank" rel="noopener">이용약관</a>
+          </div>
+        </div>
+
+        <div class="app-card">
+          <h3>🔢 공학용 계산기</h3>
+          <p>건설 및 토목 실무자를 위한 토공량, 배근, 수리 계산 특화 스마트 공학 계산기</p>
+          <div class="card-links">
+            <a href="engineering-calculator-privacy.html">개인정보처리방침</a>
+            <a href="https://kjsistop-jpg.github.io/play-legal/engineering-calculator.html" target="_blank" rel="noopener">이용약관</a>
+          </div>
+        </div>
+
+        <div class="app-card">
+          <h3>⛳ 퍼팅메이트 (거리계산)</h3>
+          <p>그린 경사도와 잔디 빠르기를 고려한 골프 퍼팅 거리 정밀 계산 및 캐디 보조</p>
+          <div class="card-links">
+            <a href="putting-privacy/">개인정보처리방침</a>
+            <a href="https://kjsistop-jpg.github.io/play-legal/putting-mate.html" target="_blank" rel="noopener">이용약관</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="policy-box">
+      <h3>🛡️ 사용자 데이터 보호 및 공시 원칙</h3>
+      <p>미래안전기술원의 모든 앱은 불필요한 개인정보(이름, 연락처, 회원가입 등)를 직접 수집하지 않으며, 이용자의 기기 내 로컬 저장을 원칙으로 합니다. 투명한 광고 운영을 위해 공인된 Google AdMob SDK를 사용하며, AdMob 인증 파일(<a href="app-ads.txt" target="_blank" style="color: #1d4ed8; text-decoration: underline;">app-ads.txt</a>)을 게시하여 검증된 광고 트래픽을 보장합니다.</p>
+    </div>
+
+    <footer>
+      <div><strong>운영 기관:</strong> 미래안전기술원 | <strong>대표자:</strong> 김진선</div>
+      <div><strong>공식 문의:</strong> <a href="mailto:kjsistop@gmail.com">kjsistop@gmail.com</a> | <strong>약관 전체보기:</strong> <a href="https://kjsistop-jpg.github.io/play-legal/" target="_blank" rel="noopener">통합 이용약관 포털</a></div>
+      <div style="margin-top: 8px; color: #94a3b8;">© 2026 미래안전기술원. All rights reserved.</div>
+    </footer>
+  </main>
+</body>
+</html>
