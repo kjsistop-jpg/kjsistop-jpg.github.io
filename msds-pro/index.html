@@ -221,6 +221,14 @@
     html{scroll-behavior:auto}
     .btn:hover{transform:none}
   }
+  @media print{
+    *{-webkit-print-color-adjust:exact; print-color-adjust:exact}
+    .top,.cta,.qrbox{display:none}
+    .hero{padding:28px 0 32px}
+    .sec,.dl{padding:28px 0}
+    .feat,.risk,.step,.print,.phone{box-shadow:none}
+    section{break-inside:avoid}
+  }
 </style>
 </head>
 <body>
