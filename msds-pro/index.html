@@ -84,8 +84,8 @@
   .nav a:hover{color:var(--blue-d)}
   .btn{display:inline-flex; align-items:center; justify-content:center; gap:9px; text-decoration:none; font-weight:700; border-radius:12px; border:1px solid transparent; transition:transform .15s ease, box-shadow .15s ease, background .15s ease}
   .btn:hover{transform:translateY(-1px)}
-  .btn-play{background:var(--green); color:#fff; padding:11px 18px; font-size:14.5px; box-shadow:0 6px 16px rgba(46,150,112,.25)}
-  .btn-play:hover{background:#27845f; color:#fff}
+  .btn-play{background:#1c7a58; color:#fff; padding:11px 18px; font-size:14.5px; box-shadow:0 6px 16px rgba(46,150,112,.25)}
+  .btn-play:hover{background:#166349; color:#fff}
   .btn-ghost{background:#fff; color:#233547; border-color:#cdd6e0; padding:11px 18px; font-size:14.5px}
   .btn-lg{padding:16px 28px; font-size:16.5px; border-radius:14px}
 
@@ -112,7 +112,7 @@
   .hero-visual{position:relative; display:flex; justify-content:center}
   .float{position:absolute; left:-6px; bottom:34px; background:#fff; color:#22303f; border-radius:14px; padding:11px 15px; box-shadow:0 14px 30px rgba(4,15,30,.35); font-size:12.5px; font-weight:700; line-height:1.45}
   .float b{display:block; font-size:16px; color:var(--navy); letter-spacing:-.02em}
-  .float span{color:#6b7a89; font-weight:600; font-size:11.5px}
+  .float span{display:block; color:#6b7a89; font-weight:600; font-size:11.5px; margin-top:2px}
 
   /* generic section */
   .sec{padding:74px 0}
@@ -154,7 +154,7 @@
   .step .b{width:34px; height:34px; border-radius:50%; background:var(--navy); color:#fff; display:grid; place-items:center; font-weight:800; font-size:15px}
 
   /* gallery */
-  .shots{display:grid; grid-template-columns:repeat(6,1fr); gap:16px; margin-top:38px}
+  .shots{display:grid; grid-template-columns:repeat(auto-fit,minmax(148px,1fr)); gap:16px; margin-top:38px}
   .shot{text-align:center}
   .shot .phone{width:100%; max-width:190px; padding:6px; border-radius:24px; background:#111c2b; box-shadow:0 14px 30px rgba(15,32,54,.16); margin:0 auto}
   .shot .phone img{border-radius:19px}
@@ -162,7 +162,9 @@
   .shot figcaption b{display:block; color:var(--ink); font-size:13px; font-weight:800; margin-bottom:2px}
   .prints{display:grid; grid-template-columns:1.15fr .85fr; gap:26px; margin-top:44px; align-items:start}
   .print{background:#fff; border:1px solid var(--line); border-radius:16px; padding:16px; box-shadow:0 10px 30px rgba(15,32,54,.09)}
-  .print img{border-radius:8px; box-shadow:0 2px 10px rgba(15,32,54,.12)}
+  .print .frame{position:relative; border-radius:8px; overflow:hidden; box-shadow:0 2px 10px rgba(15,32,54,.12)}
+  .print .frame img{border-radius:0}
+  .print .frame.cut::after{content:""; position:absolute; left:0; right:0; bottom:0; height:90px; background:linear-gradient(180deg,rgba(255,255,255,0),#fff 78%)}
   .print .cap{display:flex; justify-content:space-between; align-items:center; gap:10px; margin:14px 4px 2px; font-size:12.5px; color:#6b7a89; font-weight:600}
   .print .cap b{color:var(--ink); font-size:13.5px; font-weight:800}
 
@@ -394,23 +396,23 @@
       <div class="shots">
         <figure class="shot">
           <div class="phone"><img src="assets/shot-01.png" width="262" height="469" loading="lazy" alt="GHS 경고표지 탭에서 물질을 검색하고 A4 4분할 라벨을 미리 보는 화면"></div>
-          <figcaption><b>GHS 경고표지</b>물질 검색 · 분할 선택</figcaption>
+          <figcaption><b>GHS 경고표지</b>물질 검색</figcaption>
         </figure>
         <figure class="shot">
           <div class="phone"><img src="assets/shot-03.png" width="262" height="469" loading="lazy" alt="GHS 경고표지 4분할 라벨이 A4 한 장에 네 개 배치된 화면"></div>
-          <figcaption><b>라벨 배치</b>A4 4분할 미리보기</figcaption>
+          <figcaption><b>라벨 배치</b>4분할 미리보기</figcaption>
         </figure>
         <figure class="shot">
           <div class="phone"><img src="assets/shot-07.png" width="262" height="469" loading="lazy" alt="요약 MSDS 게시표 A4 1장 미리보기 화면"></div>
-          <figcaption><b>요약 MSDS</b>게시표 A4 1장</figcaption>
+          <figcaption><b>요약 MSDS</b>A4 1장 게시표</figcaption>
         </figure>
         <figure class="shot">
           <div class="phone"><img src="assets/shot-02.png" width="262" height="469" loading="lazy" alt="교육일지 작성 화면에서 교육 일시와 참석자, 서명을 입력하는 모습"></div>
-          <figcaption><b>교육일지 입력</b>일시 · 참석자 · 서명</figcaption>
+          <figcaption><b>교육일지 입력</b>일시·참석자·서명</figcaption>
         </figure>
         <figure class="shot">
           <div class="phone"><img src="assets/shot-06.png" width="262" height="469" loading="lazy" alt="터치 서명과 현장 사진 2장을 첨부하고 PDF 저장 버튼을 누르는 화면"></div>
-          <figcaption><b>서명·현장 사진</b>PDF 저장·공유</figcaption>
+          <figcaption><b>서명·사진</b>PDF 저장·공유</figcaption>
         </figure>
         <figure class="shot">
           <div class="phone"><img src="assets/shot-04.png" width="262" height="469" loading="lazy" alt="물질안전보건자료 근로자 교육일지 출력물 미리보기 화면"></div>
@@ -420,11 +422,11 @@
 
       <div class="prints">
         <figure class="print">
-          <img src="assets/print-summary.png" width="990" height="1148" loading="lazy" alt="요약 MSDS 현장 게시용 요약본 출력물 - 제품명, 신호어, GHS 그림문자, 안전보건표지, 5대 필수항목">
-          <figcaption class="cap"><b>요약 MSDS 현장 게시용 요약본</b><span>A4 1장 · 인쇄용</span></figcaption>
+          <div class="frame cut"><img src="assets/print-summary.png" width="990" height="1148" loading="lazy" alt="요약 MSDS 현장 게시용 요약본 출력물 - 제품명, 신호어, GHS 그림문자, 안전보건표지, 5대 필수항목"></div>
+          <figcaption class="cap"><b>요약 MSDS 현장 게시용 요약본</b><span>A4 1장 · 미리보기</span></figcaption>
         </figure>
         <figure class="print">
-          <img src="assets/print-ghs.png" width="503" height="714" loading="lazy" alt="화학물질 소분용기 경고표지 출력물 - 제품명, 위험 표시, GHS 그림문자, 보호구">
+          <div class="frame"><img src="assets/print-ghs.png" width="503" height="714" loading="lazy" alt="화학물질 소분용기 경고표지 출력물 - 제품명, 위험 표시, GHS 그림문자, 보호구"></div>
           <figcaption class="cap"><b>화학물질 소분용기 경고표지</b><span>1분할 예시</span></figcaption>
         </figure>
       </div>
